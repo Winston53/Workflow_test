@@ -7,11 +7,7 @@ jobs:
   test-local-sql:
     name: Connect and Read DB
     runs-on: self-hosted
-
     steps:
-      - name: Show runner info
-        run: |
-          Write-Host "Write-Host "Runner machine: $env:COMPUTERNAME"
       - name: Test SQL Server connection
         run: |
           sqlcmd -S "localhost" -E -Q "SELECT @@VERSION AS SQL_Version" -b
