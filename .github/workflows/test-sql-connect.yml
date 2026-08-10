@@ -14,5 +14,4 @@ jobs:
 
       - name: List all database
         run: |
-          sqlcmd -S "localhost\SQLEXPRESS01" -E -Q "SELECT name FROM sys.databases ORDER BY name" -b
-    
+          sqlcmd -S "localhost\SQLEXPRESS01" -E -C -Q "SELECT name FROM sys.databases ORDER BY name" -b
